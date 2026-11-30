@@ -1,8 +1,6 @@
-// Vul hier je Firebase Realtime Database-gegevens in (zie README.md) om telefoons te laten meedoen.
-// Laat leeg = lokale modus: alleen tv-venster + quizmaster-venster in dezelfde browser, scores tik je zelf in.
 export const FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  databaseURL: "",
-  projectId: "",
+  apiKey: "AIzaSyAdPNAwhGzIJtS6rdvjawyPsnn3NQ4ZqGs",
+  authDomain: "bevoskerst-69342.firebaseapp.com",
+  databaseURL: "https://bevoskerst-69342-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "bevoskerst-69342",
 };
