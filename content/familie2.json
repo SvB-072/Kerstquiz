@@ -1,0 +1,480 @@
+{
+ "title": "Kerstquiz Familie 2",
+ "subtitle": "1e kerstdag · 6 duo's",
+ "theme": {
+  "bg1": "#3a0f1c",
+  "bg2": "#1f0710",
+  "accent": "#f2c14e",
+  "accent2": "#3aa56b"
+ },
+ "duos": [
+  {
+   "name": "Oma & Lenthe",
+   "members": "Oma + Lenthe"
+  },
+  {
+   "name": "Femke & Joost",
+   "members": "Femke + Joost"
+  },
+  {
+   "name": "Lieke & Martine",
+   "members": "Lieke + Martine"
+  },
+  {
+   "name": "Elin & Tim",
+   "members": "Elin + Tim"
+  },
+  {
+   "name": "Jasmijn & Arjen",
+   "members": "Jasmijn + Arjen"
+  },
+  {
+   "name": "Elles & Chantal",
+   "members": "Elles + Chantal"
+  }
+ ],
+ "rounds": [
+  {
+   "title": "Kerstmuziek",
+   "intro": "Wie zingt het en wat is het?",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Welke zangeres zingt 'All I Want for Christmas Is You'?",
+     "options": [
+      "Mariah Carey",
+      "Whitney Houston",
+      "Celine Dion",
+      "Adele"
+     ],
+     "answer": 0,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welk kerstnummer bracht Wham! in 1984 uit?",
+     "options": [
+      "Jingle Bell Rock",
+      "Last Christmas",
+      "Merry Xmas Everybody",
+      "Fairytale of New York"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Wie zingt 'Driving Home for Christmas'?",
+     "options": [
+      "Chris de Burgh",
+      "Chris Rea",
+      "Elton John",
+      "Phil Collins"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welke band maakte in 1973 'Merry Xmas Everybody'?",
+     "options": [
+      "Queen",
+      "Wizzard",
+      "The Kinks",
+      "Slade"
+     ],
+     "answer": 3,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Wie zingt 'White Christmas', de best verkochte kersthit aller tijden?",
+     "options": [
+      "Frank Sinatra",
+      "Elvis Presley",
+      "Dean Martin",
+      "Bing Crosby"
+     ],
+     "answer": 3,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "In welk land werd 'Stille Nacht' voor het eerst gezongen, in 1818?",
+     "options": [
+      "Duitsland",
+      "Oostenrijk",
+      "Zwitserland",
+      "Nederland"
+     ],
+     "answer": 1,
+     "time": 20
+    }
+   ]
+  },
+  {
+   "title": "Kerst rond de wereld",
+   "intro": "Hoe vieren ze het elders?",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "In welk land is het een traditie om met Kerst kip van KFC te eten?",
+     "options": [
+      "Zuid-Korea",
+      "Brazilië",
+      "Canada",
+      "Japan"
+     ],
+     "answer": 3,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "In Australië is het met Kerst...",
+     "options": [
+      "Winter",
+      "Zomer",
+      "Herfst",
+      "Lente"
+     ],
+     "answer": 1,
+     "time": 15
+    },
+    {
+     "type": "mc",
+     "q": "In Finland heet de Kerstman Joulupukki. Wat betekent dat letterlijk?",
+     "options": [
+      "Kerstvader",
+      "Kerstster",
+      "Kerstbok",
+      "Kerstvuur"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welke kerk viert Kerst op 7 januari?",
+     "options": [
+      "De katholieke kerk",
+      "De anglicaanse kerk",
+      "De Russisch-orthodoxe kerk",
+      "De lutherse kerk"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "In welk land eet men met Kerst traditioneel panettone?",
+     "options": [
+      "Spanje",
+      "Portugal",
+      "Italië",
+      "Griekenland"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "In Catalonië 'poept' een boomstam cadeautjes als je erop slaat. Hoe heet die?",
+     "options": [
+      "Olentzero",
+      "Belsnickel",
+      "Krampus",
+      "Caga Tió"
+     ],
+     "answer": 3,
+     "time": 20,
+     "fact": "Kinderen zingen er een liedje bij en slaan er met een stok op."
+    }
+   ]
+  },
+  {
+   "title": "Eten en drinken",
+   "intro": "Het kerstdiner",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Waar zijn Brusselse spruitjes naar genoemd?",
+     "options": [
+      "Amsterdam",
+      "Brussel",
+      "Parijs",
+      "Utrecht"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Wat is de basis van glühwein?",
+     "options": [
+      "Bier",
+      "Appelsap",
+      "Whisky",
+      "Rode wijn"
+     ],
+     "answer": 3,
+     "time": 15
+    },
+    {
+     "type": "mc",
+     "q": "Welke vogel eten Britten het vaakst met Kerst?",
+     "options": [
+      "Kip",
+      "Eend",
+      "Kalkoen",
+      "Gans"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Waar wordt marsepein vooral van gemaakt?",
+     "options": [
+      "Pinda's",
+      "Amandelen",
+      "Hazelnoten",
+      "Kokos"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Wat doen Britten vaak met hun Christmas pudding vlak voor het serveren?",
+     "options": [
+      "Aansteken",
+      "Invriezen",
+      "Pellen",
+      "Roken"
+     ],
+     "answer": 0,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet het Duitse kerstbrood met gedroogd fruit en poedersuiker?",
+     "options": [
+      "Stollen",
+      "Lebkuchen",
+      "Pumpernickel",
+      "Brezel"
+     ],
+     "answer": 0,
+     "time": 20,
+     "fact": "In Nederland noemen we dat kerststol."
+    }
+   ]
+  },
+  {
+   "title": "Wie kent de familie?",
+   "intro": "Geboortedata uit Familie 2",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Wie is na de kerstdagen de eerstvolgende jarige?",
+     "options": [
+      "Jasmijn",
+      "Elles",
+      "Tim",
+      "Joost"
+     ],
+     "answer": 0,
+     "time": 20,
+     "fact": "Jasmijn is op 17 maart jarig."
+    },
+    {
+     "type": "mc",
+     "q": "Hoeveel familieleden zijn er in december jarig?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 2,
+     "time": 20,
+     "fact": "Martine, Femke en Arjen."
+    },
+    {
+     "type": "mc",
+     "q": "Hoeveel familieleden zijn er in maart jarig?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": 2,
+     "time": 20,
+     "fact": "Jasmijn, Elles en Chantal."
+    },
+    {
+     "type": "mc",
+     "q": "Wie zijn er in september jarig?",
+     "options": [
+      "Tim en Joost",
+      "Elles en Chantal",
+      "Oma en Lenthe",
+      "Martine en Arjen"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoeveel jaar is Elles jonger dan Chantal?",
+     "options": [
+      "7",
+      "9",
+      "8",
+      "10"
+     ],
+     "answer": 1,
+     "time": 20,
+     "fact": "Chantal is 40 en Elles is 31."
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel jaar zijn Martine, Tim en Arjen bij elkaar, op 25 december 2026?",
+     "answer": 132,
+     "unit": "jaar",
+     "time": 30,
+     "fact": "45 + 45 + 42."
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel jaar is Oma ouder dan Thirza?",
+     "answer": 68,
+     "unit": "jaar",
+     "time": 30
+    }
+   ]
+  },
+  {
+   "title": "Schat het maar",
+   "intro": "Wie zit het dichtst bij? Typ een getal.",
+   "questions": [
+    {
+     "type": "estimate",
+     "q": "Hoeveel tanden heeft een volwassene, wijsheidstanden meegerekend?",
+     "answer": 32,
+     "unit": "tanden",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel liter bloed heeft een volwassen mens ongeveer?",
+     "answer": 5,
+     "unit": "liter",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel toetsen heeft een standaard piano?",
+     "answer": 88,
+     "unit": "toetsen",
+     "time": 30,
+     "fact": "52 witte en 36 zwarte."
+    },
+    {
+     "type": "estimate",
+     "q": "Hoe hoog is de Euromast in Rotterdam in meters?",
+     "answer": 185,
+     "unit": "meter",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Hoe hoog is de Mount Everest in meters?",
+     "answer": 8849,
+     "unit": "meter",
+     "time": 30
+    }
+   ]
+  },
+  {
+   "title": "Spelletjes",
+   "intro": "Geen telefoon nodig, de quizmaster geeft de punten",
+   "questions": [
+    {
+     "type": "task",
+     "q": "Woordenjacht! Schrijf in 45 seconden zoveel mogelijk dingen op die je in een kerstboom kunt hangen.",
+     "host": "Duo met de meeste unieke woorden: 100 punten, tweede 50. Papier en pennen klaarleggen."
+    },
+    {
+     "type": "task",
+     "q": "Rijmpje! Bedenk in 60 seconden een rijmpje over Kerst en lees het voor.",
+     "host": "Het publiek klapt voor de mooiste: 100 punten, tweede 50."
+    }
+   ]
+  },
+  {
+   "title": "Finale: dubbele punten",
+   "intro": "Alles telt dubbel!",
+   "multiplier": 2,
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Hoeveel kaarsen staan er op een menora tijdens Chanoeka?",
+     "options": [
+      "7",
+      "9",
+      "8",
+      "12"
+     ],
+     "answer": 1,
+     "time": 25,
+     "fact": "Acht kaarsen plus de dienstkaars, de shamash."
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet de Franse kersttaart 'bûche de Noël' in het Nederlands?",
+     "options": [
+      "Kerstkrans",
+      "Kerstbrood",
+      "Kerstkoek",
+      "Kerststronk"
+     ],
+     "answer": 3,
+     "time": 25
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet 26 december in Engeland?",
+     "options": [
+      "Christmas Eve",
+      "Epiphany",
+      "Boxing Day",
+      "Twelfth Night"
+     ],
+     "answer": 2,
+     "time": 25
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet de Kerstman in Italië?",
+     "options": [
+      "Père Noël",
+      "Babbo Natale",
+      "Papá Noel",
+      "Weihnachtsmann"
+     ],
+     "answer": 1,
+     "time": 25
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel kilometer is de gemiddelde afstand van de aarde tot de maan?",
+     "answer": 384400,
+     "unit": "km",
+     "time": 30
+    }
+   ]
+  }
+ ]
+}

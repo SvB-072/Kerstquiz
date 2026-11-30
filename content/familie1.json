@@ -1,0 +1,472 @@
+{
+ "title": "Kerstquiz Familie 1",
+ "subtitle": "2e kerstdag · 5 duo's",
+ "theme": {
+  "bg1": "#0e3b2e",
+  "bg2": "#06211a",
+  "accent": "#f2c14e",
+  "accent2": "#d6453d"
+ },
+ "duos": [
+  {
+   "name": "Opa & Feline",
+   "members": "Opa + Feline"
+  },
+  {
+   "name": "Oma & Isabelle",
+   "members": "Oma + Isabelle"
+  },
+  {
+   "name": "Marijn & Elin",
+   "members": "Marijn + Elin"
+  },
+  {
+   "name": "Kathinka & Lieke",
+   "members": "Kathinka + Lieke"
+  },
+  {
+   "name": "Femke & Rosalie",
+   "members": "Femke + Rosalie"
+  }
+ ],
+ "rounds": [
+  {
+   "title": "Kerst op het witte doek",
+   "intro": "Films, boeken en sneeuwpoppen",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "In welke kerstfilm wordt Kevin per ongeluk alleen thuis achtergelaten?",
+     "options": [
+      "Elf",
+      "The Polar Express",
+      "Home Alone",
+      "Love Actually"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet het rendier met de rode neus?",
+     "options": [
+      "Dasher",
+      "Rudolf",
+      "Blitzen",
+      "Prancer"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet de sneeuwpop in de Disneyfilm Frozen?",
+     "options": [
+      "Frosty",
+      "Sven",
+      "Olaf",
+      "Kristoff"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet de gierigaard uit het kerstverhaal van Charles Dickens?",
+     "options": [
+      "Scrooge",
+      "Fagin",
+      "Marley",
+      "Gargamel"
+     ],
+     "answer": 0,
+     "time": 20,
+     "fact": "Het verhaal heet 'A Christmas Carol' en verscheen in 1843."
+    },
+    {
+     "type": "mc",
+     "q": "In welke stad zoekt Buddy in de film 'Elf' zijn vader op?",
+     "options": [
+      "Londen",
+      "Chicago",
+      "New York",
+      "Toronto"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welke animatiefilm uit 2004 speelt zich af op een magische trein naar de Noordpool?",
+     "options": [
+      "Arthur Christmas",
+      "Klaus",
+      "The Polar Express",
+      "Fred Claus"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet het groene wezen dat in het boek van Dr. Seuss Kerst wil stelen?",
+     "options": [
+      "Shrek",
+      "De Hulk",
+      "De Grinch",
+      "Gollum"
+     ],
+     "answer": 2,
+     "time": 20
+    }
+   ]
+  },
+  {
+   "title": "Het echte kerstverhaal",
+   "intro": "Geschiedenis en tradities",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "In welke plaats werd Jezus volgens het kerstverhaal geboren?",
+     "options": [
+      "Nazareth",
+      "Bethlehem",
+      "Jeruzalem",
+      "Jericho"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welk van deze was GEEN geschenk van de wijzen uit het oosten?",
+     "options": [
+      "Goud",
+      "Wierook",
+      "Mirre",
+      "Zilver"
+     ],
+     "answer": 3,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoeveel zondagen telt de advent, de tijd voor Kerst?",
+     "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Uit welk land komt de traditie om een versierde kerstboom in huis te zetten?",
+     "options": [
+      "Frankrijk",
+      "Zweden",
+      "Amerika",
+      "Duitsland"
+     ],
+     "answer": 3,
+     "time": 20,
+     "fact": "Die gewoonte ontstond in Duitsland, ruwweg vijfhonderd jaar geleden."
+    },
+    {
+     "type": "mc",
+     "q": "Waar of niet waar: Coca-Cola heeft de Kerstman in het rood bedacht.",
+     "options": [
+      "Niet waar",
+      "Waar"
+     ],
+     "answer": 0,
+     "time": 15,
+     "fact": "De rode Kerstman bestond al voor 1931. Coca-Cola maakte hem wel wereldberoemd."
+    },
+    {
+     "type": "mc",
+     "q": "Welk feest vieren veel christenen op 6 januari?",
+     "options": [
+      "Pinksteren",
+      "Pasen",
+      "Sint-Maarten",
+      "Driekoningen"
+     ],
+     "answer": 3,
+     "time": 20
+    }
+   ]
+  },
+  {
+   "title": "Raad het getal",
+   "intro": "Wie zit het dichtst bij? Typ een getal.",
+   "questions": [
+    {
+     "type": "estimate",
+     "q": "Hoeveel botten heeft een volwassen mens?",
+     "answer": 206,
+     "unit": "botten",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Hoe hoog is de Dom van Utrecht in meters?",
+     "answer": 112,
+     "unit": "meter",
+     "time": 30,
+     "fact": "Het is de hoogste kerktoren van Nederland."
+    },
+    {
+     "type": "estimate",
+     "q": "Hoe lang is de Afsluitdijk in kilometers?",
+     "answer": 32,
+     "unit": "km",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Hoe hoog is de Eiffeltoren in meters, antenne meegerekend?",
+     "answer": 330,
+     "unit": "meter",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel inwoners heeft Nederland? Antwoord in miljoenen.",
+     "answer": 18,
+     "unit": "miljoen",
+     "time": 30
+    }
+   ]
+  },
+  {
+   "title": "Wie kent de familie?",
+   "intro": "Geboortedata uit Familie 1",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Wie van deze vier is in december jarig?",
+     "options": [
+      "Femke",
+      "Marijn",
+      "Opa",
+      "Feline"
+     ],
+     "answer": 0,
+     "time": 20,
+     "fact": "Femke is op 8 december jarig."
+    },
+    {
+     "type": "mc",
+     "q": "Wie van deze vier is na 26 december als eerste weer jarig?",
+     "options": [
+      "Marijn",
+      "Opa",
+      "Isabelle",
+      "Elin"
+     ],
+     "answer": 0,
+     "time": 20,
+     "fact": "Marijn is op 10 februari jarig, Opa op 20 februari."
+    },
+    {
+     "type": "mc",
+     "q": "Wie is op Halloween, 31 oktober, jarig?",
+     "options": [
+      "Marijn",
+      "Kathinka",
+      "Sander",
+      "Femke"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Hoeveel familieleden zijn er in juli of augustus jarig?",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+     ],
+     "answer": 3,
+     "time": 20,
+     "fact": "Kathinka, Lieke, Feline en Rosalie."
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel jaar zijn Opa en Oma samen, op 26 december 2026?",
+     "answer": 163,
+     "unit": "jaar",
+     "time": 30,
+     "fact": "Opa is 83 en Oma is 80."
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel jaar zit er tussen Opa en Feline, de oudste en de jongste?",
+     "answer": 70,
+     "unit": "jaar",
+     "time": 30
+    },
+    {
+     "type": "estimate",
+     "q": "Wat is de som van de leeftijden van Lieke, Rosalie, Elin, Isabelle en Feline?",
+     "answer": 79,
+     "unit": "jaar",
+     "time": 30,
+     "fact": "18 + 17 + 16 + 15 + 13."
+    }
+   ]
+  },
+  {
+   "title": "Nederland in de winter",
+   "intro": "Schaatsen, markten en oliebollen",
+   "questions": [
+    {
+     "type": "mc",
+     "q": "In welk jaar werd de laatste Elfstedentocht gereden?",
+     "options": [
+      "1985",
+      "2005",
+      "1963",
+      "1997"
+     ],
+     "answer": 3,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Langs hoeveel steden loopt de Elfstedentocht?",
+     "options": [
+      "9",
+      "11",
+      "12",
+      "13"
+     ],
+     "answer": 1,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welke Limburgse plaats staat bekend om zijn kerstmarkt in de grotten?",
+     "options": [
+      "Maastricht",
+      "Roermond",
+      "Valkenburg",
+      "Venlo"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Welk lichtkunstfestival is elke winter te zien langs de Amsterdamse grachten?",
+     "options": [
+      "Glow",
+      "Lichtjesavond",
+      "Amsterdam Light Festival",
+      "Winterland"
+     ],
+     "answer": 2,
+     "time": 20
+    },
+    {
+     "type": "mc",
+     "q": "Wat eten we in Nederland traditioneel op oudejaarsavond?",
+     "options": [
+      "Kruidnoten",
+      "Speculaas",
+      "Oliebollen",
+      "Poffertjes"
+     ],
+     "answer": 2,
+     "time": 15
+    }
+   ]
+  },
+  {
+   "title": "Spelletjes",
+   "intro": "Geen telefoon nodig, de quizmaster geeft de punten",
+   "questions": [
+    {
+     "type": "task",
+     "q": "Tekenen! Eén van het duo tekent in 45 seconden een kerstboom vol cadeaus. De ander kijkt toe.",
+     "host": "Zelf kiezen: mooiste tekening 100 punten, tweede 50. Papier en pennen klaarleggen."
+    },
+    {
+     "type": "task",
+     "q": "Uitbeelden! Eén van het duo beeldt een kerstfilm uit, de ander raadt.",
+     "host": "Geraden binnen 30 seconden: 100 punten. Niet geraden: 0. Duo's doen dit om de beurt."
+    }
+   ]
+  },
+  {
+   "title": "Finale: dubbele punten",
+   "intro": "Alles telt dubbel!",
+   "multiplier": 2,
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Hoeveel rendieren trekken de slee van de Kerstman, Rudolf niet meegerekend?",
+     "options": [
+      "6",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": 1,
+     "time": 25,
+     "fact": "In het gedicht 'A Visit from St. Nicholas' zijn het er acht."
+    },
+    {
+     "type": "mc",
+     "q": "Welke Finse stad noemt zich het officiële thuis van de Kerstman?",
+     "options": [
+      "Rovaniemi",
+      "Helsinki",
+      "Tampere",
+      "Oulu"
+     ],
+     "answer": 0,
+     "time": 25
+    },
+    {
+     "type": "mc",
+     "q": "Hoe heet de rode kerstplant in het Nederlands?",
+     "options": [
+      "Hulst",
+      "Maretak",
+      "Kerstster",
+      "Amaryllis"
+     ],
+     "answer": 2,
+     "time": 25,
+     "fact": "In het Engels heet hij poinsettia."
+    },
+    {
+     "type": "mc",
+     "q": "Onder welke plant mag je met Kerst zoenen?",
+     "options": [
+      "Hulst",
+      "Kerstster",
+      "Klimop",
+      "Maretak"
+     ],
+     "answer": 3,
+     "time": 25
+    },
+    {
+     "type": "estimate",
+     "q": "Hoeveel cadeaus krijgt de 'ware liefde' in totaal in het lied 'The Twelve Days of Christmas'?",
+     "answer": 364,
+     "unit": "cadeaus",
+     "time": 30,
+     "fact": "Alle twaalf dagen bij elkaar opgeteld: 364."
+    }
+   ]
+  }
+ ]
+}
